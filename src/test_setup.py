@@ -1,0 +1,1 @@
+print("AICTE Project Environment is Working!")

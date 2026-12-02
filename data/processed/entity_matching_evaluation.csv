@@ -1,0 +1,7 @@
+Entity 1,Entity 2,Expected Match
+Arunachal Pradesh,Arunachal Pradesh,1
+Andhra Pradesh,Andhra Pradesh,1
+Karnataka,Karnataka,1
+Andhra Pradesh,Madhya Pradesh,0
+Arunachal Pradesh,Himachal Pradesh,0
+Karnataka,Kerala,0
